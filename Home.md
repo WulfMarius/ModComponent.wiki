@@ -1,6 +1,6 @@
 # ModComponent
 
-ModComponent is an infrastructure mod for The Long Dark by Hinterland Games Studio, Inc.
+ModComponent is an infrastructure mod for [The Long Dark](http://www.thelongdark.com/) by [Hinterland Studio Inc.](http://hinterlandgames.com/)
 
 This mod itself does not provide or change any game items or game mechanics, but rather provides a framework for other mods to make it easier to create new items and mechanics and integrate them properly into the game.
 

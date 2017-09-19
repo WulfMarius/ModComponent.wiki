@@ -2,7 +2,9 @@
 > Before you can install a mod, you will need to install the ModLoader by [zeobviouslyfakeacc](https://github.com/zeobviouslyfakeacc).<br/>
 > A tutorial for doing this is available [[here|Installing ModLoader]].
 
-Many mods are hosted on github and the files needed for installation are found on their github page.
+Many mods are hosted on github and the files needed for installation are found on their github page.<br/>
+This tutorial will show you step-by-step how to download the files from github and put them into the correct folder.
+
 
 1. Open a browser and go to the mod's github page e.g [https://github.com/WulfMarius/FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars) and click on the link to the releases of the mod.
 

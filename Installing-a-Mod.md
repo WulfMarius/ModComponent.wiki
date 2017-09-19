@@ -1,5 +1,5 @@
 > ### Note:
-> Before you can install a mod, you will need to install the ModLoader by [zeobviouslyfakeacc](https://github.com/zeobviouslyfakeacc).<br/>
+> Before you can install a mod, you will need to install the Mod Loader by [zeobviouslyfakeacc](https://github.com/zeobviouslyfakeacc).<br/>
 > A tutorial for doing this is available [[here|Installing ModLoader]].
 
 Many mods are hosted on github and the files needed for installation are found on their github page.

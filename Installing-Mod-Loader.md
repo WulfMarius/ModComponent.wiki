@@ -8,7 +8,7 @@ So installing it is probably the first thing you want to do, when you want to us
 
 ![Step 1](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/installing-mod-loader/01.png)
 
-2. This will show all the releases of the mod with the latest release showing at the top.<br/>
+2. This will show all the releases of the installer with the latest release showing at the top.<br/>
 Click on the jar file to download it.<br/>
 Ignore the links to download the source code, you won't need it.
 

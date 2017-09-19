@@ -6,7 +6,7 @@ Many mods are hosted on github and the files needed for installation are found o
 This tutorial will show you step-by-step how to download the files from github and put them into the correct folder.
 
 
-1. Open a browser and go to the mod's github page e.g [https://github.com/WulfMarius/FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars) and click on the link to the releases of the mod.
+1. Open a browser and go to the mod's github page (e.g. [https://github.com/WulfMarius/FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)) and click on the link to the releases of the mod.
 
 ![Step 1](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/installing-a-mod/01.png)
 

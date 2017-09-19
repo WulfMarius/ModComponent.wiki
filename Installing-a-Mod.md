@@ -11,11 +11,12 @@ This tutorial will show you step-by-step how to download the files from github a
 ![Step 1](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/installing-a-mod/01.png)
 
 2. This will show all the releases of the mod with the latest release showing at the top.<br/>
-Click on the file(s) to download them. Ignore the links to download the source code, you won't need it.
+Click on the file(s) to download them.<br/>
+Ignore the links to download the source code, you won't need it.
 
 ![Step 2](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/installing-a-mod/02.png)
 
-3. When download finished, open the folder where your browser stored the file(s). **Don't open the files directly!**<br/>
+3. When the download finished, open the folder where your browser stored the file(s). **Don't open the files directly!**<br/>
 The screenshot shows how to do this with Google Chrome:
    1. Click on the little triangle.
    2. Click on "Show in folder"

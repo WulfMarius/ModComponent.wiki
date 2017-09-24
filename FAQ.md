@@ -14,5 +14,10 @@ A: Rather not. I'll be happy to explain how ModComponent works and how it can be
 
 ***
 
+Q: Can I link to your Github page or one of your mod's pages?<br/>
+A: Yes, the more the merrier. This is all public content after all.
+
+***
+
 Q: How did you learn how to do this?<br/>
 A: I have a master's degree in computer science and more than 15 years of experience as a professional software engineer. Reading and learning about my field of work is rather common for me, so my interest in modding and Unity lead to me learning that too.

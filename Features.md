@@ -5,3 +5,16 @@ Food/Drink items may contain [[alcohol]] that can affect the player character.
 # Servings
 
 Food/Drink items may be configured to contain multiple [[servings]].
+
+# Loot Tables
+
+New items can be added to the existing loot tables and then spawn randomly while the player searchers containers.
+
+# Spawns
+
+New items can be made to spawn in locations with a configurable chance ("fixed" / "chance-based").
+
+# Custom Implementations for Tool Items
+
+Tool items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (e.g. "OnEquipped", "OnPrimaryAction")<br/>
+See [Binoculars](https://github.com/WulfMarius/Binoculars)

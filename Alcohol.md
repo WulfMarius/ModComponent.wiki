@@ -14,3 +14,7 @@ This **helps preventing frostbite** but also results in an **increased risk for 
 * Alcohol causes your body to lose more water, causing **faster dehydration**.
 
 * Alcohol causes **increased fatigue**
+
+* Starting at about 0.05%/0.5‰ blood alcohol concentration: **blurry vision**.
+
+* Starting at about 0.1%/1‰ blood alcohol concentration: **staggering**.

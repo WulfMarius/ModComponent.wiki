@@ -28,4 +28,10 @@ It isn't necessary to understand it, but it might help to get the big picture.
 
 [[Architecture]]
 
+# Auto Mapper
+
+Eliminates the need to write glue code for mapping items.
+
+[[Auto Mapper]]
+
 TBD

@@ -1,3 +1,5 @@
+> Since version 1.2.3
+
 Gear items (items that can be picked up) can be configured to appear additionally to the ones already present in the vanilla game.
 
 The `GearSpawnReader` will look for configuration files in the directory `mods/gear-spawns`.

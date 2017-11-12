@@ -12,7 +12,7 @@ New items can be added to the existing loot tables and then spawn randomly while
 
 # Spawns
 
-New items can be made to spawn in locations with a configurable chance ("fixed" / "chance-based").
+New items can be made to [[spawn|Gear-Spawns]] in locations with a configurable chance ("fixed" / "chance-based").
 
 # Custom Implementations for Tool Items
 

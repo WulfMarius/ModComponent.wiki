@@ -24,7 +24,7 @@ An item spawn definition consist of the item's name and its position. Optionally
 * ItemName is the item's name as it appears in the DeveloperConsole. Items introduced by mods can be used as well.<br/>E.g.: `BasicBoots` or `CannedMangoes`
 * The position is a Vector with 3 mandatory components separated by comma: x,y,z.<br/>E.g.: `1.23,2.34567,-123.456789`
 * The rotation is a Vector with 3 mandatory components, representing the euler angles of the corresponding Quaternion.<br/>E.g. `0,-34.0374,0`<br/>The default value is `0,0,0`
-* Spawn Change is a float representing the probability in per cent that the item actually spawns, so '100' or above means "will definitely spawn" and '0' or below means "will definitely not spawn". E.g.: `80.5`<br/>The default value is `100`
+* Spawn Chance is a numeric value representing the probability in per cent that the item actually spawns, so '100' or above means "will definitely spawn" and '0' or below means "will definitely not spawn". E.g.: `80.5`<br/>The default value is `100`
 
 
 ## Example

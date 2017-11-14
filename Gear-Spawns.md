@@ -1,5 +1,7 @@
 > Since version 1.2.3
 
+> **IMPORTANT**: Version 1.2.4 contains a critical bugfix for this feature.
+
 Gear items (items that can be picked up) can be configured to appear additionally to the ones already present in the vanilla game.
 
 The `GearSpawnReader` will look for configuration files in the directory `mods/gear-spawns`.
@@ -38,3 +40,6 @@ An item spawn definition consist of the item's name and its position. Optionally
     # Pleasant Valley
     scene=RuralRegion
     item=Rope p=1453.5633,48.7212,1029.07641 r=0,186.75,0 c=80
+
+> This example can be downloaded [here](https://github.com/WulfMarius/ModComponent/releases/download/1.2.4/gear-spawns-example.zip)<br/>
+> Simply extract the contents of the zip into the mods folder, then edit the existing file or create new ones.

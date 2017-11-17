@@ -18,3 +18,7 @@ New items can be made to [[spawn|Gear-Spawns]] in locations with a configurable 
 
 Tool items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (e.g. "OnEquipped", "OnPrimaryAction")<br/>
 See [Binoculars](https://github.com/WulfMarius/Binoculars)
+
+# Custom Implementations for Clothing Items
+
+Clothing items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (current "OnPutOn", "OnTakeOff")<br/>

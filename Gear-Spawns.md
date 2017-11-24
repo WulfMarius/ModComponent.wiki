@@ -1,6 +1,4 @@
-> Since version 1.2.3
-
-> **IMPORTANT**: Version 1.2.4 contains a critical bugfix for this feature.
+> Since version 1.3.1
 
 > Coordinates, rotations, item, scene and loot table names can be obtained in-game by using the [Coordinates-Grabber](https://github.com/WulfMarius/Coordinates-Grabber/releases/latest)
 

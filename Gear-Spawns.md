@@ -72,5 +72,5 @@ A loot table entry definition consists of the item's name and its weight:
     # no more Beef Jerky in glove boxes!
     item=BeefJerky w=0
 
-> This example can be downloaded [here](https://github.com/WulfMarius/ModComponent/releases/download/1.2.4/gear-spawns-example.zip)<br/>
+> This example can be downloaded [here](https://github.com/WulfMarius/ModComponent/releases/download/1.3.1/gear-spawns-example.zip)<br/>
 > Simply extract the contents of the zip into the mods folder, then edit the existing file or create new ones.

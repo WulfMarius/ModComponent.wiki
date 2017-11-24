@@ -2,6 +2,8 @@
 
 > **IMPORTANT**: Version 1.2.4 contains a critical bugfix for this feature.
 
+> Coordinates, rotations, item, scene and loot table names can be obtained in-game by using the [Coordinates-Grabber](https://github.com/WulfMarius/Coordinates-Grabber/releases/latest)
+
 Gear items (items that can be picked up) can be configured to appear additionally to the ones already present in the vanilla game.
 
 The `GearSpawnReader` will look for configuration files in the directory `mods/gear-spawns`.

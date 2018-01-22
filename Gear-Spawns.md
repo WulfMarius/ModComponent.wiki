@@ -16,7 +16,7 @@ Separating individual scenes or themes into individual files might make it easie
 
 
 ### Scene
-The scene of the item spawn must be defined first:
+The [[scene|Scenes]] of the item spawn must be defined first:
 
     scene=<SceneName>
 

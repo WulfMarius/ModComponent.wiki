@@ -35,7 +35,7 @@ An item spawn definition consists of the item's name and its position. Optionall
 
 
 ### Loot Table
-The loot table of the loot table entry must be defined first:
+The [[loot table|Loot Tables]] of the loot table entry must be defined first:
 
     loottable=<LootTableName>
 

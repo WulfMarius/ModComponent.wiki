@@ -31,5 +31,8 @@ Example:
 
 
 > Important: RequiredGear and RequiredGearUnits must be of the same length
-
 > Item names can be obtained in-game by using the [Coordinates-Grabber](https://github.com/WulfMarius/Coordinates-Grabber/releases/latest)
+
+## Known Issues
+
+The newly crafted items may not be at 100% condition. Thats because the vanilla game treats them the same as a newly found item and all of the craftable vanilla items are set to spawn in perfect condition.

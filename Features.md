@@ -20,9 +20,10 @@ New [[blueprints|Blueprints]] can be defined for crafting existing or modded ite
 
 # Custom Implementations for Tool Items
 
-Tool items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (e.g. "OnEquipped", "OnPrimaryAction")<br/>
+Tool items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (e.g. "OnEquipped", "OnPrimaryAction")  
 See [Binoculars](https://github.com/WulfMarius/Binoculars)
 
 # Custom Implementations for Clothing Items
 
-Clothing items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (current "OnPutOn", "OnTakeOff")<br/>
+Clothing items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (currently "OnPutOn", "OnTakeOff")  
+See [Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)

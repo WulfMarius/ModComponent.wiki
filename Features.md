@@ -1,29 +1,50 @@
-# Alcohol
+# Supported Item Types
 
-Food/Drink items may contain [[alcohol]] that can affect the player character.
+### Clothing
+Any and all types of clothing, including accessories.
 
-# Servings
+Clothing items can bring their own implementation, allowing for completely new game mechanics, e.g. the Ski Goggles from [Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack) reduce the brightness while worn.
 
-Food/Drink items may be configured to contain multiple [[servings]].
+### Food / Drink
+Consumable food and drink items, including things that can / need to be cooked.  
+These items may contain [[alcohol]] that can affect the player character.  
+These items may be configured to contain multiple [[servings]].
 
-# Loot Tables
+### Generic Items
+Items than don't have a primary function, but can still be carried around in the players inventory.  
+These items can be configured to be harvestable, required for crafting or suitable for making fires.
 
-New items can be added to the existing loot tables and then spawn randomly while the player searchers containers.
+### Tools
+Either items that can be equipped to perform a specific function (like the rifle) or an item that simply sits in the inventory and is required for a certain task (like the sewing kit).
 
-# Spawns
+Tool items can bring their own implementation, allowing for completely new game mechanics, e.g. the [Binoculars](https://github.com/WulfMarius/Binoculars) actually allow you to see far away things.
 
-New items can be made to [[spawn|Gear-Spawns]] in locations with a configurable chance ("fixed" / "chance-based").
+
+# Supported Item Behaviours
+
+All behaviours can be attached to all items.
+
+### Accelerant
+Configure which items can be used as accelerants to increase the chance to successfully start a fire.
+
+### Fire Starter
+Configure which items can be used to start fires and how effective they are.
+
+### Harvestable
+Configure which items can be broken down and which resources they yield.
+
+### Repairable
+Configure which items can be repaired and which tools and items are required for this.
+
 
 # Blueprints
 
 New [[blueprints|Blueprints]] can be defined for crafting existing or modded items.
 
-# Custom Implementations for Tool Items
+# Loot Tables
 
-Tool items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (e.g. "OnEquipped", "OnPrimaryAction")  
-See [Binoculars](https://github.com/WulfMarius/Binoculars)
+New items can be added to the existing loot tables and then spawn randomly while the player searches containers.
 
-# Custom Implementations for Clothing Items
+# Spawns
 
-Clothing items can bring their own implementation, allowing for completely new game mechanics with callbacks for the most common actions (currently "OnPutOn", "OnTakeOff")  
-See [Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)
+New items can be made to [[spawn|Gear-Spawns]] in locations with a configurable probability ("fixed" / "chance-based").

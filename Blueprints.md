@@ -35,4 +35,4 @@ Example:
 
 ## Known Issues
 
-The newly crafted items may not be at 100% condition. Thats because the vanilla game treats them the same as a newly found item and all of the craftable vanilla items are set to spawn in perfect condition.
+The newly crafted items may not be at 100% condition. That's because the vanilla game treats them the same as a newly found item and all of the craftable vanilla items are set to spawn in perfect condition.

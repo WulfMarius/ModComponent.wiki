@@ -30,7 +30,7 @@ Example:
     }
 
 
-> Important: RequiredGear and RequiredGearUnits must be of the same length
+> Important: RequiredGear and RequiredGearUnits must be of the same length  
 > Item names can be obtained in-game by using the [Coordinates-Grabber](https://github.com/WulfMarius/Coordinates-Grabber/releases/latest)
 
 ## Known Issues

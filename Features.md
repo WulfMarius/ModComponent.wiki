@@ -41,6 +41,10 @@ Configure which items can be repaired and which tools and items are required for
 
 New [[blueprints|Blueprints]] can be defined for crafting existing or modded items.
 
+# Radial
+
+Items can be configured to appear in certain submenus of the radial control when they are present in the user's inventory.
+
 # Loot Tables
 
 New items can be added to the existing loot tables and then spawn randomly while the player searches containers.

@@ -17,7 +17,7 @@ These items can be configured to be harvestable, required for crafting or suitab
 ### Tools
 Either items that can be equipped to perform a specific function (like the rifle) or items that simply sit in the inventory and are required for a certain task (like the sewing kit).
 
-Tool items can bring their own implementation, allowing for completely new game mechanics, e.g. the [Binoculars](https://github.com/WulfMarius/Binoculars) actually allows you to see far away things.
+Tool items can bring their own implementation, allowing for completely new game mechanics, e.g. the [Binoculars](https://github.com/WulfMarius/Binoculars) actually allow you to see far away things.
 
 
 # Supported Item Behaviours

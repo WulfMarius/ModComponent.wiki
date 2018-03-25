@@ -7,7 +7,8 @@ AssetBundles can be created with Unity 2017.2.1 (free).
 
 The Long Dark currently (v1.27) uses Unity 2017.2.1 (professional).
 
-> The [template project](https://github.com/WulfMarius/ModComponent/tree/master/Template/Unity) from ModComponent can be a good start for a new unity project.
+> The [template project](https://github.com/WulfMarius/ModComponent/tree/master/Template/Unity) from ModComponent can be a good start for a new unity project.  
+> The [sample project](https://github.com/WulfMarius/ModComponent/tree/master/Sample) from ModComponent shows how a simple item mod can look like.  
 
 # Wwise
 SoundBanks can be created with WWise 2017.2.1.6524.

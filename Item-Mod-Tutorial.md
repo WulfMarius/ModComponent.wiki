@@ -6,6 +6,7 @@ Creating your own item mod with ModComponent involves 4 steps:
 4. Testing and fine-tuning.
 
 # 3D Models, Sounds and Icons
+*TBD*
 
 
 # Building an Asset Bundle
@@ -13,8 +14,11 @@ Creating your own item mod with ModComponent involves 4 steps:
 For this step you need the correct version of Unity installed.  
 The correct version is listed on [[For-Developers]].
 
+*TBD*
 
 
 # Installing your Mod
+*TBD*
 
 # Testing and Fine-Tuning
+*TBD*

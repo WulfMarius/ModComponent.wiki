@@ -11,7 +11,7 @@ Creating your own item mod with ModComponent involves 4 steps:
 
 # Building an Asset Bundle
 
-For this step you need the correct version of Unity installed. (listed on [[For-Developers]]).
+> For this step you need the correct version of Unity installed. (listed on [[For-Developers]]).
 
 The easiest way to start your Unity project is to use the template project: https://github.com/WulfMarius/ModComponent/tree/master/Template (Download the [whole repository as zip](https://github.com/WulfMarius/ModComponent/archive/master.zip) and then copy the "Template" folder)
 
@@ -19,8 +19,9 @@ Remember that you need to save your scene and project to prevent loss of work an
 Save when you feel like you completed a step and are confident that the current state of the project is good.  
 Consider using a versioning system like [Git](https://git-scm.com/), even if you don't intend to share your mod (which you should really do!)
 
-* Decide which name you want to use for your asset bundle and assign the folders "InventoryGridItems" and "Prefabs" and the file "Localization.csv" to the asset bundle with that name.  
-See section "Working with AssetBundles" in https://unity3d.com/learn/tutorials/topics/scripting/assetbundles-and-assetbundle-manager for how to do this. (If your mod requires additional assets, you will need to assign them to the asset bundle as well.)
+* Decide which name you want to use for your asset bundle and assign the folders "InventoryGridItems" and "Prefabs" and the file "Localization.csv" to the asset bundle with that name. Variants are not required.  
+See section "Working with AssetBundles" in https://unity3d.com/learn/tutorials/topics/scripting/assetbundles-and-assetbundle-manager for how to do this.  
+(If your mod requires additional assets, you will need to assign them to the asset bundle as well.)
 
 * For each item you want to make, repeat the following steps:
   * Import your 3D model into the "Models" folder.
@@ -37,7 +38,8 @@ This is very important, because a lot of the functions in TLD expect items to ha
 
 
 * Export the asset bundle with the menu item "Assets > Build AssetBundles"  
-The asset bundle will be created in the folder "AssetBundles" in your Unity project. (It will be next to the "Assets" folder, so you won't see it in the Unity Editor. Use a file explorer instead.)
+The asset bundle will be created as new file in the folder "AssetBundles" in your Unity project. The file will automatically receive the extension ".unity3d". Do not remove this extension - it is required by the Auto-Mapper.  
+(The folder "AssetBundles" will be next to the "Assets" folder, so you won't see it in the Unity Editor. Use a file explorer instead.)
 
 
 # Installing your Mod
@@ -66,20 +68,21 @@ Using the console, you can add a new item to your inventory with
 `add [gearname]`
 
 The "gearname" for your item(s) is either the "Console Name" you configured in the Unity Editor, or the name of the prefab without the leading "GEAR_".  
-So `add carkey` (the gearname is case-insensitive) would add a new car key to your inventory (assuming such an item exists).
+So `add carkey` (the gearname is case-insensitive) would add a new car key to your inventory (assuming such an item exists).  
+(The console provides auto-complete for all known gearnames.)
 
 Look into your inventory and you should see the item.  
 It should have an icon, a name, description and properties (weight, etc.) according to your configuration.  
 *This tests your basic configuration, icons and localization*
 
-Drop the item and see if the reticle will react to it and show its name.
+Drop the item and see if the reticle will react to it and show its name.  
 *This tests your collider*
 
-Move the item around and compare it with other existing items. See if its size, color and texture is good and matches what you wanted to have. Pick it up and rotate it in the inspect view.
+Move the item around and compare it with other existing items. See if its size, color and texture is good and matches what you wanted to have. Pick it up and rotate it in the inspect view.  
 *This tests the size and look of your model*
 
-The item should be back in your inventory now. See if it still has the correct icon and properties.
-*This tests if the item works properly when being found an picked up*
+The item should be back in your inventory now. See if it still has the correct icon and properties.  
+*This tests if the item works properly when being found and picked up*
 
 If you created an item with a primary function, e.g. food, test if you can use the item and see if it behaves correctly. Depending on what type of item you created, this can be more complex and require multiple steps. E.g. for clothing you might want to try and combine it with different other items to see how they overlap on the paper doll.
 

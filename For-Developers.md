@@ -35,4 +35,8 @@ Eliminates the need to write glue code for mapping items.
 
 [[Auto Mapper]]
 
-TBD
+# Item Mod Tutorial
+
+A tutorial for creating your own item mod with ModComponent
+
+[[Item Mod Tutorial]]

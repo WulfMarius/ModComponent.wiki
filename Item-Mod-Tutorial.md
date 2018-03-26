@@ -15,9 +15,14 @@ Creating your own item mod with ModComponent involves 4 steps:
 
 The easiest way to start your Unity project is to use the template project: https://github.com/WulfMarius/ModComponent/tree/master/Template (Download the [whole repository as zip](https://github.com/WulfMarius/ModComponent/archive/master.zip) and then copy the "Template" folder)
 
-Remember that you need to save your scene and project to prevent loss of work and data.  
+Ignore the contents of the folders "Editor" and "Plugins" for now, but do not delete them - They are required!
+
+> Remember that you need to save your scene and project to prevent loss of work and data.  
 Save when you feel like you completed a step and are confident that the current state of the project is good.  
 Consider using a versioning system like [Git](https://git-scm.com/), even if you don't intend to share your mod (which you should really do!)
+
+> You can take a look at the [example project](https://github.com/WulfMarius/ModComponent/tree/master/Example) to see how the finished result might look.
+
 
 * Decide which name you want to use for your asset bundle and assign the folders "InventoryGridItems" and "Prefabs" and the file "Localization.csv" to the asset bundle with that name. Variants are not required.  
 See section "Working with AssetBundles" in https://unity3d.com/learn/tutorials/topics/scripting/assetbundles-and-assetbundle-manager for how to do this.  
@@ -36,7 +41,6 @@ This is very important, because a lot of the functions in TLD expect items to ha
   * Add the required texts to "Localization.csv". (For details see [[Basic Item Configuration]])
 
 
-
 * Export the asset bundle with the menu item "Assets > Build AssetBundles"  
 The asset bundle will be created as new file in the folder "AssetBundles" in your Unity project. The file will automatically receive the extension ".unity3d". Do not remove this extension - it is required by the Auto-Mapper.  
 (The folder "AssetBundles" will be next to the "Assets" folder, so you won't see it in the Unity Editor. Use a file explorer instead.)
@@ -48,7 +52,7 @@ The asset bundle will be created as new file in the folder "AssetBundles" in you
 
 * Create the folder "TheLongDark/mods/auto-mapped"
 * Copy your asset bundle into this folder.  
-You can create additional subfolders inside "auto-mapped", this will keep it nice and tidy.
+*You can create additional subfolders inside "auto-mapped", this will keep it nice and tidy.*
 
 Optional:
 * Create a [[gear spawn configuration|Gear-Spawns]] for your item(s).  

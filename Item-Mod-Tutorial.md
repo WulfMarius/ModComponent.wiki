@@ -5,7 +5,43 @@ Creating your own item mod with ModComponent involves 4 steps:
 3. Installing your mod
 4. Testing and fine-tuning
 
-# 3D Models, Sounds and Icons
+# Assets (3D Models, Sounds, Textures and Icons)
+
+## 3D Models
+
+## Sounds
+
+## Textures
+
+Textures are regular images that are used in the UI (e.g. representing items in the player's inventory, a backdrop in the skills list), applied to 3D objects to make them look more realistic or basically anywhere else in the game.
+
+> The difference between a texture and an icon in this tutorial is in the technical way they are provided.  
+> Some things in TLD are called "icons" because that's they represent (Wikipedia: "a pictogram or ideogram displayed on a computer screen"), but technically they are still provided as a texture.  
+> So while an item needs an "inventory icon", you still need to provide a "texture" for this.
+
+Unity can handle textures in many different image formats (PNG, JPEG, BMP, etc.) and they can be edited with any regular image manipulation software.  
+Unity will automatically export textures that are used by exported prefabs. Textures that are only referenced by scripts (either your own, plugins or TLD directly) need to be assigned to an Asset Bundle or in a folder that's assigned to an Asset Bundle.
+
+When you have a suitable image, import it as a new asset and configure its settings in the Inspector.  
+For "inventory icons" the settings can usually be left at their defaults.
+
+#### Alpha Is Transparency
+
+Use the "alpha" channel of the texture and interpret is as transparency. That means the texture might have area that are completely invisible (it will have "holes"). If the image does not have an alpha channel (e.g. JPG, BMP), there will be no invisible areas.
+
+This setting should be enabled when using textures for "icons" and basically everywhere, where a texture is displayed over some background.
+
+
+#### Generate Mip Maps
+
+Mipmaps are pre-calculated smaller versions of the original texture. At runtime the most suitable size of the texture is used, which improves rendering speed and quality, since the mipmaps can be produced using are "more expensive" algorithms.
+
+The only downside of this is increased size (the total size of the mipmaps will be 1/3 of the original texture).
+
+Usually there's no reason to disable mipmaps.
+
+## Icons
+
 *TBD*
 
 
@@ -37,7 +73,7 @@ This collider is used for detecting items under the reticle. A BoxCollider is us
   * Create a [prefab](https://docs.unity3d.com/Manual/Prefabs.html) from your finished GameObject and name it "GEAR_...", e.g. "GEAR_CarKey".  
 This is very important, because a lot of the functions in TLD expect items to have a name like that.
   * Move your new prefab into the "Prefabs" folder.
-  * Add a suitable inventory icon in the folder "InventoryGridIcons". (For details see [[Basic Item Configuration]])
+  * Add a suitable texture as inventory icon in the folder "InventoryGridIcons". (For details see [[Basic Item Configuration]])
   * Add the required texts to "Localization.csv". (For details see [[Basic Item Configuration]])
 
 

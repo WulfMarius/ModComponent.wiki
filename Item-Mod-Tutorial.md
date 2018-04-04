@@ -27,7 +27,7 @@ For "inventory icons" the settings can usually be left at their defaults.
 
 #### Alpha Is Transparency
 
-Use the "alpha" channel of the texture and interpret is as transparency. That means the texture might have area that are completely invisible (it will have "holes"). If the image does not have an alpha channel (e.g. JPEG, BMP), there will be no invisible areas.
+Use the "alpha" channel of the texture and interpret is as transparency. That means the texture might have areas that are completely invisible (it will have "holes"). If the image does not have an alpha channel (e.g. JPEG, BMP), there will be no invisible areas.
 
 This setting should be enabled when using textures for "icons" and basically everywhere, where a texture is displayed over some background.
 

@@ -2,6 +2,17 @@
 > Before you can install a mod, you will need to install the Mod Loader by [zeobviouslyfakeacc](https://github.com/zeobviouslyfakeacc).<br/>
 > A tutorial for doing this is available [[here|Installing Mod Loader]].
 
+# The Mod-Installer
+
+Many mods can be installed using the [Mod-Installer](https://github.com/WulfMarius/Mod-Installer).  
+
+It is highly suggested to use the Mod-Installer, since it provides automatic downloading and installing of all files, including required libraries.
+
+The Mod-Installer can also search for new versions of mods and alert to the user to mods that are completely new, recently updated or having an update.
+
+
+# Manual Installation
+
 Many mods are hosted on github and the files needed for installation are found on their github page.
 This tutorial will show you step-by-step how to download the files from github and put them into the correct folder.
 

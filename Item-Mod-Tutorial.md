@@ -60,7 +60,7 @@ Consider using a versioning system like [Git](https://git-scm.com/), even if you
 > You can take a look at the [example project](https://github.com/WulfMarius/ModComponent/tree/master/Example) to see how the finished result might look.
 
 
-* Decide which name you want to use for your asset bundle and assign the folders "InventoryGridItems" and "Prefabs" and the file "Localization.csv" to the asset bundle with that name. Variants are not required.  
+* Decide which name you want to use for your asset bundle and assign the folders "InventoryGridIcons" and "Prefabs" and the file "Localization.csv" to the asset bundle with that name. Variants are not required.  
 See section "Working with AssetBundles" in https://unity3d.com/learn/tutorials/topics/scripting/assetbundles-and-assetbundle-manager for how to do this.  
 (If your mod requires additional assets, you will need to assign them to the asset bundle as well.)
 

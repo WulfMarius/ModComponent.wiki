@@ -53,3 +53,8 @@ It is also possible to change the spawn chance for existing items.
 New items can be made to spawn in locations with a configurable probability ("fixed" / "chance-based").
 
 Everything is configured by creating [[gear-spawn configurations|Gear-Spawns]]
+
+
+# Alternative Item Actions
+
+A right click action can be bound to all interactive things, either providing additional interactions or overriding existing ones.

@@ -27,6 +27,9 @@ All behaviours can be attached to all items.
 ### Accelerant
 Configure which items can be used as accelerants to increase the chance to successfully start a fire.
 
+### Burnable
+Configure which items can be burnt in a fire and how much temperature and time they provide.
+
 ### Fire Starter
 Configure which items can be used to start fires and how effective they are.
 

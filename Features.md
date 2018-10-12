@@ -1,9 +1,15 @@
 # Supported Item Types
 
+### Beds
+All types of item that can be used to sleep on/in.
+
 ### Clothing
 Any and all types of clothing, including accessories.
 
 Clothing items can bring their own implementation, allowing for completely new game mechanics, e.g. the Ski Goggles from [Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack) reduce the brightness while worn.
+
+### First Aid
+Items that treat afflications or restore condition.
 
 ### Food / Drink
 Consumable food and drink items, including things that can / need to be cooked.  
@@ -11,8 +17,11 @@ These items may contain [[alcohol]] that can affect the player character.
 These items may be configured to contain multiple [[servings]].
 
 ### Generic Items
-Items than don't have a primary function, but can still be carried around in the players inventory.  
+Items that don't have a primary function, but can still be carried around in the players inventory.  
 These items can be configured to be harvestable, required for crafting or suitable for making fires.
+
+### Liquid Items
+Items that can hold liquids.
 
 ### Tools
 Either items that can be equipped to perform a specific function (like the rifle) or items that simply sit in the inventory and are required for a certain task (like the sewing kit).
@@ -38,6 +47,15 @@ Configure which items can be broken down and which resources they yield.
 
 ### Repairable
 Configure which items can be repaired and which tools and items are required for this.
+
+### Scent
+Configure which items emit a smell and increase animal detection.
+
+### Sharpenable
+Configure which items can be sharpened to restore their condition.
+
+### Stackable
+Configure which items can be stacked in the inventory.
 
 
 # Blueprints

@@ -33,11 +33,9 @@ The 4 textures must share a basename and be organized in a specific folder struc
 The field `Main Texture` is to be set to "[basename]".
 
 Two additional **grayscale** textures (one for female, one for male) determine how to blend between the undamaged and damaged textures.  
+The darker a blend area is the less damage is required to render the damaged texture instead of the undamaged one.  
 White areas will always render the undamaged texture, black areas will always render the damaged area.  
-Areas in between will render the undamaged texture if the damage of the item is less than the gray value and the damaged texture if the damage if the item larger than the gray value.
 
-Example:
-A blend area with 50% black will render as undamaged if the item's condition is above 50% and as damaged otherwise.
 
 * ClothingPaperDoll/Male_blend/[basename]\_M\_.png *(male)*
 * ClothingPaperDoll/Female_blend/[basename]\_F\_.png *(female)*

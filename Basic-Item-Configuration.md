@@ -40,3 +40,26 @@ So the item "GEAR_RubberDuck" must have its inventory icon texture at "/Inventor
 [<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inventory-icon-name.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inventory-icon-name.png)
 
 > Since the lookup is purely by convention, this can also be used to override pre-existing inventory icons by simply providing icons with matching paths.
+
+
+# Inspect Mode Model
+
+"Inspect Mode" happens when the user picks up an item.  
+The item will be shown in the center of the screen, allowing to user to "inspect" it and its properties.
+
+## Default
+The default way is to always show the same model for the same item.  
+In this case `Inspect Model` and `Normal Model` are left empty and the item carries the `Renderer` and `Collider`.
+
+[<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-default-01.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-default-01.png)  [<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-default-02.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-default-02.png)
+
+## Alternative Inspect Model
+It is possible to show a different model during inspect.  
+In order to do this, the item itself **must not** carry a `Renderer` or `Collider` directly.  
+[<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-01.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-01.png)
+
+Instead add one child with a `Renderer` for the "Inspect Mode Model" and another child with a `Renderer` and `Collider` for the "Normal Mode Model".  
+[<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-02.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-02.png) [<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-03.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-03.png) [<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-04.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-04.png)
+
+Then drag those children to the `Inspect Mode Model` and `Normal Mode Model` respectively.  
+[<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-05.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/inspect-alt-05.png)

@@ -1,3 +1,5 @@
+See also [[Clothing Item Configuration]]
+
 # Localized Texts
 
 All of the texts displayed in the game are localized in one way or another.  

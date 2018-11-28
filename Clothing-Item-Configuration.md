@@ -33,7 +33,7 @@ The 4 textures must share a basename and be organized in a specific folder struc
 The field `Main Texture` is to be set to "[main_basename]".
 
 Two additional **grayscale** textures (one for female, one for male) determine how to blend between the undamaged and damaged textures.  
-The darker a blend area is the less damage is required to render the damaged texture instead of the undamaged one.  
+The darker a blend area the less damage is required to render the damaged texture instead of the undamaged one.  
 White areas will always render the undamaged texture, black areas will always render the damaged area.  
 
 
@@ -42,4 +42,4 @@ White areas will always render the undamaged texture, black areas will always re
 
 The field `Blend Texture` is to be set to "[blend_basename]\_M\_"
 
-[<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/clothing-textures-01.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/clothing-textures-01.png)  [<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/clothing-textures-02.png" height="200">](https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/clothing-textures-02.png)
+<img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/clothing-textures-01.png">  <img src="https://raw.githubusercontent.com/WulfMarius/ModComponent/master/Images/item-configuration/clothing-textures-02.png">

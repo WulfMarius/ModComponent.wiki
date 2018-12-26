@@ -21,6 +21,7 @@ The sounds (event names) in bank will be made available.
 * `.dll`: This will be treated as an assembly and loaded accordingly.  
 The classes in the assembly will NOT be loaded or inspected for further bootstrapping. If you need bootstrapping from your assembly (e.g. harmony) put it directly in the "mods" directory, so the Mod-Loader will handle it.
 
+All other files will be ignored!
 
 # Item Types
 
